@@ -1,5 +1,5 @@
 **Objective**
-Renty, a local marketplace that help neighbours rent,sell secondhand product and exchange product quickly from their phones  .
+Renty, a local marketplace that help neighbours rent, exchange product and sell secondhand product quickly from their phones  .
 
 **Audience**
 Rental from Professionals Rental between Individuals . 
