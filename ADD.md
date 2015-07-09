@@ -1,5 +1,5 @@
 
-**Objective**
+****Objective****
 Renty, a local marketplace that help neighbours rent,sell secondhand product and exchange product quickly from their phones  .
 
 **Audience **
