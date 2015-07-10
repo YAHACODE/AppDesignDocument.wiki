@@ -15,7 +15,12 @@ Renty, a local marketplace that help neighbours rent, exchange product and sell 
 
 #Technical#
 * External Services : punnub with parse for texting(chat), google maps API for location.
-* Screens : home page(product page), search page(categories, map...), add product page, chat page, profile page.
+* Screens : 
+  - Home page(product page). 
+  - search page(categories, map...).
+  - add product page. 
+  - chat page. 
+  - profile page.
 * View/View .
 * Controllers/Classes .
 * Data Model : 
