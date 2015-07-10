@@ -23,7 +23,8 @@ Renty, a local marketplace that help neighbours rent, exchange product and sell 
 * Screens : 
   - Home page(product page). 
   - search page(categories, map...).
-  - add product page. 
+  - add product .
+  - product page .
   - chat page. 
   - profile page.
   - Login screen .
