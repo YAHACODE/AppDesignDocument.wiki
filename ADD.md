@@ -27,16 +27,35 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
 * Screens : 
   - Home page(product page). 
   - search page(categories, map...).
-  - add product .
-  - product page .
-  - chat page. 
-  - profile page.
-  - Login screen .
+  - add item .
+  - item detail page .
+  - messaging page. 
+  - MyStuff page.
+  - Login screen (Landing page for new user).
+  - account creation page
 * View/View .
 * Controllers/Classes .
 * Data Model : 
-  - User : new User class is created whenever a user sign up with an email address or Facebook account.   This name is used to log in and it displayed in the app when the user creates posts(products)or contact (chat) with other user .          
+  - User : new User class is created whenever a user sign up with an email address or Facebook account.   This name is used to log in and it displayed in the app when the user creates posts(products)or contact (chat) with other user .
+
+User
+{
+  var userFirstName: String
+  var userLastName: String
+  var userItems: Array
+  var userImage: UIImage
+  var userLocation: CLLocation
+  var userEmail: String
+  var userFollowingList: Array
+  var password: String
+  var userName: String  
+}          
      - Follow other users
+
+Relationship Table
+{
+  var relationship: Array (contains fromUser, toUser)
+}
      - View product posted by other users
      - Post product
      - Customize product with filters.
