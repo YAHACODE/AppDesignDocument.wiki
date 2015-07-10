@@ -14,11 +14,21 @@ Renty, a local marketplace that help neighbours rent, exchange product and sell 
 * Do you need a specific item?  Search for the items you want by categories (Electronics, Fashion, Automobile, etc.)
 
 #Technical#
-* External Services: punnub with parse, firebase, venmo API, google maps API.
-* Screens : home page, search page, add product page, chat page, profile page.
+* External Services : punnub with parse for texting(chat), google maps API for location.
+* Screens : home page(product page), search page(categories, map...), add product page, chat page, profile page.
 * View/View .
 * Controllers/Classes .
-* Data Models.
+* Data Model : 
+- sign up with an email address or Facebook account.
+- Follow other users
+view product posted by other users
+post product
+Customize your product with filters
+delete product
+chat with users
+open product
+search for product(tags, location )
+flag product 
 
 
 #MVP Milestones#
