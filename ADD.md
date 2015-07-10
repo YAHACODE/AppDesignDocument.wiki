@@ -36,10 +36,8 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
 * View/View .
 * Controllers/Classes .
 * Data Model : 
-  - User : new User class is created whenever a user sign up with an email address or Facebook account.   This name is used to log in and it displayed in the app when the user creates posts(products)or contact (chat) with other user .
-
-User
-{
+  - User : new User class is created whenever a user sign up with an email address or Facebook account.   This name is used to log in and it displayed in the app when the user creates posts(products)or contact (chat) with other user . 
+  {
   var userFirstName: String
   var userLastName: String
   var userItems: Array
@@ -49,13 +47,12 @@ User
   var userFollowingList: Array
   var password: String
   var userName: String  
-}          
+  }          
      - Follow other users
-
-Relationship Table
-{
-  var relationship: Array (contains fromUser, toUser)
-}
+      Relationship Table
+       {
+      var relationship: Array (contains fromUser, toUser)
+       }
      - View product posted by other users
      - Post product
      - Customize product with filters.
