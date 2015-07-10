@@ -2,9 +2,9 @@
 Renty, a local marketplace that help neighbours rent, exchange product and sell secondhand product quickly from their phones  .
 
 #Audience#
-*Rental from Professionals Rental between Individuals . 
-*Target : sellers, renters ...
-*Target audience age: Millenials, 18-50
+* Rental from Professionals Rental between Individuals . 
+* Target : sellers, renters ...
+* Target audience age: Millenials, 18-50
 
 #Experience#
 *Renty is the social marketplace for Renting, exchanging and selling with friends and neighbours!  (with people nearby)
