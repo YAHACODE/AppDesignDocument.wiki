@@ -51,10 +51,17 @@ product are the photos, title, price...
  - Post  : store relation between user and product .
    
 
-
 #MVP Milestones#
-* Week 1:
- - start the project
- - add the user interface 
- - Add basic instructions to display first time app is launched
- - ....
+* Friday, July 10th, 2015
+
+* Friday, July 17th, 2015
+
+* Friday, July 24th, 2015
+
+* Friday, July 30th, 2015
+
+* Friday, August 7th, 2015
+Critical: Polish
+Clean-up code .
+Fix bugs .
+Testing.
