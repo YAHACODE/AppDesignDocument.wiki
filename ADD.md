@@ -8,9 +8,11 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
 
 #Audience#
 * Rental from Professionals Rental between Individuals . 
-* Target : sellers, renters ...
-* Target audience age: Millenials, 18-50
-
+* Target :  sellers, renters ...(Any Country, Gender )
+* Target audience age : Millenials, 18-50
+* Time : Minimal, 1-5 minutes (to add a product or look for a certain product).
+*Inspiration : amazon app, offerup, zilock, craigslist, Renthing .
+ 
 #Experience#
 * Renty is the social marketplace for Renting, exchanging and selling with friends and neighbours!  (with people nearby)
 * you upload a new item very quickly, you choose if you want to rent it or sell it or exchange it  .
@@ -31,8 +33,10 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
 * View/View .
 * Controllers/Classes .
 * Data Model : 
-   - sign up with an email address or Facebook account.
-   - Follow other users
+  - User : new User class is created whenever a user sign up with an email address or Facebook account.
+    This name is used to log in and it displayed in the app when the user creates posts(products) or       
+    contact (chat) with other user .            
+    - Follow other users
    - View product posted by other users
    - Post product
    - Customize your product with filters
