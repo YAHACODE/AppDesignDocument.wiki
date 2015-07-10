@@ -19,7 +19,7 @@ Renty, a local marketplace that help neighbours rent, exchange product and sell 
 * View/View .
 * Controllers/Classes .
 * Data Model : 
-   -  sign up with an email address or Facebook account.
+   - sign up with an email address or Facebook account.
    -  Follow other users
    -  view product posted by other users
    -  post product
