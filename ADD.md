@@ -61,7 +61,7 @@ product are the photos, title, price...
 * Friday, July 30th, 2015
 
 * Friday, August 7th, 2015
- - Critical: Polish
- - Clean-up code .
- - Fix bugs .
- - Testing.
+ -Critical: Polish.
+ -Clean-up code .
+ -Fix bugs .
+ -Testing.
