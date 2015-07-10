@@ -14,10 +14,10 @@ When you find something you like, all you need to do is have a quick chat with t
 Do you need a specific item?  Search for the items you want by categories (Electronics, Fashion, Automobile, etc.)
 
 #Technical#
-*External Services: punnub with parse, firebase, venmo API, google maps API
-*Screens : home page, search page, add product page, chat page, profile page
-*View/View 
-*Controllers/Classes 
+*External Services: punnub with parse, firebase, venmo API, google maps API.
+*Screens : home page, search page, add product page, chat page, profile page.
+*View/View .
+*Controllers/Classes .
 *Data Models.
 
 
