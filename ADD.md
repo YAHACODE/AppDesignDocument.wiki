@@ -1,5 +1,5 @@
 # Objective #
-Renty, a local marketplace that help neighbours rent,exchange and sell secondhand product quickly from their phones  .
+Renty, a local marketplace that help neighbours rent, exchange and sell secondhand product quickly from their phones  .
  - save money and earn money .
  - Help community and support..
  - no shipping, no waiting, no extra fees.
