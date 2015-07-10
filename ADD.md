@@ -46,8 +46,7 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
   var userEmail: String
   var userFollowingList: Array
   var password: String
-  var userName: String  
-  }          
+  var userName: String }          
      - Follow other users
      - View product posted by other users
      - Post product
