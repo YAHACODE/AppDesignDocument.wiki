@@ -44,8 +44,8 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
 
 
 #MVP Milestones#
-Week 1:
--start the project
--add the user interface 
--Add basic instructions to display first time app is launched
--....
+* Week 1:
+ - start the project
+ - add the user interface 
+ - Add basic instructions to display first time app is launched
+ - ....
