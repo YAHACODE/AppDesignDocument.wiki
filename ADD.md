@@ -49,10 +49,6 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
   var userName: String  
   }          
      - Follow other users
-       - Relationship Table
-         {
-         var relationship: Array (contains fromUser, toUser)
-         }
      - View product posted by other users
      - Post product
      - Customize product with filters.
@@ -61,6 +57,11 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
      - Open product
      - Search for product(tags, location )
      - Flag product 
+ 
+- Relationship Table
+         {
+         var relationship: Array (contains fromUser, toUser)
+         }
  - Product:A Product class is created for each Product in a deck.The most important properties of a product are the photos, title, price...
  - Follow : stores all follow relationships between users. Whenever a user follows another user, a Follow  object is created .
  - Chat   : when a user start a chat, a chat object is created .
