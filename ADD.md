@@ -33,18 +33,26 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
 * View/View .
 * Controllers/Classes .
 * Data Model : 
-  - User : new User class is created whenever a user sign up with an email address or Facebook account.
-    This name is used to log in and it displayed in the app when the user creates posts(products) or       
-    contact (chat) with other user .            
-    - Follow other users
-   - View product posted by other users
-   - Post product
-   - Customize your product with filters
-   - Delete product
-   - Chat with users
-   - Open product
-   - Search for product(tags, location )
-   - Flag product 
+   - User : new User class is created whenever a user sign up with an email address or Facebook account.
+     This name is used to log in and it displayed in the app when the user creates posts(products) or       
+     contact (chat) with other user .            
+     - Follow other users
+     - View product posted by other users
+     - Post product
+     - Customize product with filters.
+     - Delete product
+     - Chat with users
+     - Open product
+     - Search for product(tags, location )
+     - Flag product 
+  - Product: A Product class is created for each Product in a deck. The most important properties of a  
+   product are the photos, title, price... 
+  - Follow : stores all follow relationships between users. Whenever a user follows another user, a Follow  
+   object is created .
+  - Chat   : When a user start a chat, a chat object is created .
+
+
+   
 
 
 #MVP Milestones#
