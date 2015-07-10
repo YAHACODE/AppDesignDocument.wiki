@@ -22,13 +22,13 @@ Renty, a local marketplace that help neighbours rent, exchange product and sell 
    -  1 sign up with an email address or Facebook account.
    -  Follow other users
    -  view product posted by other users
-post product
-Customize your product with filters
-delete product
-chat with users
-open product
-search for product(tags, location )
-flag product 
+   -  post product
+   -   Customize your product with filters
+   -   delete product
+   -   chat with users
+   -   open product
+   -   search for product(tags, location )
+   -   flag product 
 
 
 #MVP Milestones#
