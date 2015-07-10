@@ -8,10 +8,10 @@ Renty, a local marketplace that help neighbours rent, exchange product and sell 
 
 #Experience#
 *Renty is the social marketplace for Renting, exchanging and selling with friends and neighbours!  (with people nearby)
-*you upload a new item very quickly, you choose if you want to rent it or sell it or exchange it  .
-*you will have access to the items you need, listed by locals.... maps
- *When you find something you like, all you need to do is have a quick chat with the seller or add the item to your watching list..
-*Do you need a specific item?  Search for the items you want by categories (Electronics, Fashion, Automobile, etc.)
+you upload a new item very quickly, you choose if you want to rent it or sell it or exchange it  .
+you will have access to the items you need, listed by locals.... maps
+When you find something you like, all you need to do is have a quick chat with the seller or add the item to your watching list..
+Do you need a specific item?  Search for the items you want by categories (Electronics, Fashion, Automobile, etc.)
 
 #Technical#
 *External Services: punnub with parse, firebase, venmo API, google maps API
