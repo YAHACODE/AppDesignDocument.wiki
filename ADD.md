@@ -58,7 +58,7 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
      - Search for product(tags, location )
      - Flag product 
  
-- Relationship Table
+ - Relationship Table
          {
          var relationship: Array (contains fromUser, toUser)
          }
