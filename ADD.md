@@ -48,7 +48,7 @@ product are the photos, title, price...
  - Follow : stores all follow relationships between users. Whenever a user follows another user, a Follow  object is created .
  - Chat   : When a user start a chat, a chat object is created .
  - FlaggedContent - stores which content was flagged by which user. When a user flags a post, a FlaggedContent object is created
- - post  : Relation between user and product . 
+ - Post  : Relation between user and product . 
    
 
 
