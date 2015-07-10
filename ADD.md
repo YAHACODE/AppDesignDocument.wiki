@@ -21,7 +21,9 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
 * Do you need a specific item?  Search for the items you want by categories (Electronics, Fashion, Automobile, etc.)
 
 #Technical#
-* External Services : punnub with parse for texting(chat), google maps API for location.
+* External Services : 
+  - punnub with parse for texting(chat). 
+  - google maps API for location.
 * Screens : 
   - Home page(product page). 
   - search page(categories, map...).
