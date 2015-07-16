@@ -46,8 +46,7 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
      - Flag product 
 * Data Model : 
   - User : 
-       -{
-        var userFirstName: String
+        - var userFirstName: String
         var userLastName: String
         var userItems: Array
         var userImage: UIImage
