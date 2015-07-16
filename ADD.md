@@ -45,18 +45,19 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
      - Search for product(tags, location )
      - Flag product 
 * Data Model : 
-  - User : new User class is created whenever a user sign up with an email address or Facebook account.   This name is used to log in and it displayed in the app when the user creates posts(products)or contact (chat) with other user . 
-      - {
-     var userFirstName: String
-     var userLastName: String
-     var userItems: Array
-     var userImage: UIImage
-     var userLocation: CLLocation
-     var userEmail: String
-     var userFollowingList: Array
-     var password: String
-     var userName: String }          
+  - User : 
+       -{
+        var userFirstName: String
+        var userLastName: String
+        var userItems: Array
+        var userImage: UIImage
+        var userLocation: CLLocation
+        var userEmail: String
+        var userFollowingList: Array
+        var password: String
+        var userName: String }          
      
+ new User class is created whenever a user sign up with an email address or Facebook account.   This name is used to log in and it displayed in the app when the user creates posts(products)or contact (chat) with other user .
 
    stores all follow relationships between users. Whenever a user follows another user, a Follow  object is created .
  - Product:A Product class is created for each Product in a deck.The most important properties of a product are the photos, title, price...
