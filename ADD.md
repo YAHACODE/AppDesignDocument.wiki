@@ -51,7 +51,7 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
   - User : 
         - var userFirstName: String
         - var userLastName: String
-        - var userItems: Array
+        - var userProduct: Array
         - var userImage: UIImage
         - var userLocation: CLLocation
         - var userEmail: String
@@ -66,8 +66,7 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
        - var title: String
        - var Description: String
        - var price: String
-       - var Category: Array
-
+ 
  A Product class is created for each Product in a deck.The most important properties of a product are the photos, title, price...
  
  - FlaggedContent  : 
@@ -76,7 +75,7 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
 
 #MVP Milestones#
 * Friday, July 10th, 2015
-
+- [ ]Make wireframes design.
 * Friday, July 17th, 2015
 
 * Friday, July 24th, 2015
