@@ -75,7 +75,8 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
 
 #MVP Milestones#
 * Friday, July 10th, 2015
-- [ ]Make wireframes design.
+  - [ ] incomplete
+  - [x] completed
 * Friday, July 17th, 2015
 
 * Friday, July 24th, 2015
