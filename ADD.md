@@ -11,7 +11,7 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
 * Target :  sellers, renters ...(Any Country, Gender )
 * Target audience age : Millenials, 18-50
 * Time : Minimal, 1-5 minutes (to add a product or look for a certain product).
-*Inspiration : amazon app, offerup, zilock, craigslist, Renthing .
+* Inspiration : amazon app, offerup, zilock, craigslist, Renthing .
  
 #Experience#
 * Renty is the social marketplace for Renting, exchanging and selling with friends and neighbours!  (with people nearby)
