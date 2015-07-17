@@ -91,12 +91,20 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
   - [x] Building the Timeline(product page).
   - [x] Creating a Custom Post Table View Cell.
   - [x] Decorating the Post Table View Cell.
+  - [x] Keeping the UI up to Date .
 
 * Friday, July 30th, 2015
-  - [x] Keeping the UI up to Date .
   - [x] Implementing location ,Pull-To-Refresh and Endless Scrolling.
+  - [x] Implementing a product Search with Parse.
+  - [x] Implementing chat.
+  - [x] Fixing a Memory Issue.
+  - [x] Fixing a Memory Issue.
 
 * Friday, August 7th, 2015
+  - [x] Adding a Signup and Login Screen .
+  - [x] Fixing a Memory Issue.
+  - [x] Adding Basic Error Handling.
+  - [x] Improving the Design.
   - [x] Critical : Polish .
   - [x] Clean-up code .
   - [x] Fix bugs .
