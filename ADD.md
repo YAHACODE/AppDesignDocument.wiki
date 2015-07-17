@@ -74,9 +74,16 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
    
 
 #MVP Milestones#
+
 * Friday, July 10th, 2015
   - [x] Make wireframes design . 
   - [x] Setting up Parse .
+  - [x] Creating the Data Model in Parse .
+  - [x] Setting up the Xcode Project .
+  - [x] Connecting to our Parse Backend .
+  - [x] Connecting to our Parse Backend .
+  - [x] Connecting to our Parse Backend .
+
 * Friday, July 17th, 2015
   - [x] .
   - [x] .
