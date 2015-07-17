@@ -60,7 +60,7 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
      
  new User class is created whenever a user sign up with an email address or Facebook account.   This name is used to log in and it displayed in the app when the user creates posts(products)or contact (chat) with other user .
 
- - Product:
+ - Product :
        - var productphotos: UIImage
        - var title: String
        - var Description: String
