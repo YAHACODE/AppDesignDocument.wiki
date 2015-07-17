@@ -100,7 +100,7 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
   - [x] Implementing chat (MESSAGING WITH PARSE).
 
 * Friday, August 7th, 2015
-  - [x] Adding a Signup and Login Screen .
+  - [] Adding a Signup and Login Screen .
   - [x] Fixing a Memory Issue.
   - [x] Adding Basic Error Handling.
   - [x] Improving the Design.
