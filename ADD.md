@@ -78,7 +78,7 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
   - [x] Make wireframes design . 
   - [x] Setting up Parse .
 * Friday, July 17th, 2015
-  - [x]
+  - [x] .
   - [x]
   - [x]
 
