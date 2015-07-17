@@ -76,24 +76,24 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
 #MVP Milestones#
 * Friday, July 10th, 2015
   - [x] Make wireframes design . 
-  - [] Setting up Parse .
+  - [x] Setting up Parse .
 * Friday, July 17th, 2015
-  - []
-  - []
-  - []
+  - [x]
+  - [x]
+  - [x]
 
 * Friday, July 24th, 2015
-  - []
-  - []
-  - []
+  - [x]
+  - [x]
+  - [x]
 
 * Friday, July 30th, 2015
-  - []
-  - []
-  - []
+  - [x]
+  - [x]
+  - [x]
 
 * Friday, August 7th, 2015
-  - []Critical : Polish.
-  - []Clean-up code.
-  - []Fix bugs.
-  - []Testing.
+  - [x] Critical : Polish.
+  - [x] Clean-up code.
+  - [x] Fix bugs.
+  - [x] Testing.
