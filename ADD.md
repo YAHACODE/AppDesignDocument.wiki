@@ -79,21 +79,21 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
   - [x] Setting up Parse .
 * Friday, July 17th, 2015
   - [x] .
-  - [x]
-  - [x]
+  - [x] .
+  - [x] .
 
 * Friday, July 24th, 2015
   - [x]
-  - [x]
-  - [x]
+  - [x] .
+  - [x] .
 
 * Friday, July 30th, 2015
-  - [x]
-  - [x]
-  - [x]
+  - [x] .
+  - [x] .
+  - [x] .
 
 * Friday, August 7th, 2015
-  - [x] Critical : Polish.
-  - [x] Clean-up code.
-  - [x] Fix bugs.
-  - [x] Testing.
+  - [x] Critical : Polish .
+  - [x] Clean-up code .
+  - [x] Fix bugs .
+  - [x] Testing .
