@@ -83,7 +83,7 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
   - [x] .
 
 * Friday, July 24th, 2015
-  - [x]
+  - [x] .
   - [x] .
   - [x] .
 
