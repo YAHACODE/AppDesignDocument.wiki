@@ -19,6 +19,15 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
 * you will have access to the items you need, listed by locals.... (map)
 * When you find something you like, all you need to do is have a quick chat with the seller or add the item to your watching list..
 * Do you need a specific item?  Search for the items you want by categories (Electronics, Fashion, Automobile, etc.)
+*    - Follow other users
+     - View product posted by other users
+     - Post product
+     - Customize product with filters.
+     - Delete product
+     - Chat with users
+     - Open product
+     - Search for product(tags, location )
+     - Flag product 
 
 #Technical#
 
@@ -36,16 +45,6 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
   - LoginscreenViewController (Landing page for new user).
   - accountcreationpageViewController .
   
-* Controllers/Classes .
-     - Follow other users
-     - View product posted by other users
-     - Post product
-     - Customize product with filters.
-     - Delete product
-     - Chat with users
-     - Open product
-     - Search for product(tags, location )
-     - Flag product 
 
 * Data Model : 
   - User : 
@@ -68,10 +67,11 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
        - var price: String
        - var Category: Array
 
-
 A Product class is created for each Product in a deck.The most important properties of a product are the photos, title, price...
- - Chat  : when a user start a chat, a chat object is created .
- - FlaggedContent - stores which content was flagged by which user. When a user flags a post, a FlaggedContent object is created
+ 
+ - FlaggedContent: 
+
+stores which content was flagged by which user. When a user flags a post, a FlaggedContent object is created
    
 
 #MVP Milestones#
