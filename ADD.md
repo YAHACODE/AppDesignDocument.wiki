@@ -81,23 +81,20 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
   - [x] Creating the Data Model in Parse .
   - [x] Setting up the Xcode Project .
   - [x] Connecting to our Parse Backend .
-  - [x] Connecting to our Parse Backend .
-  - [x] Connecting to our Parse Backend .
 
 * Friday, July 17th, 2015
-  - [x] .
-  - [x] .
-  - [x] .
+  - [x] Setting up the App Structure (UITabBarController, ViewController)
+  - [x] Adding Product (Taking Photos, adding information, uploading )
 
 * Friday, July 24th, 2015
-  - [x] .
-  - [x] .
-  - [x] .
+  - [x] Fetching Data(products)from Parse .
+  - [x] Building the Timeline(product page).
+  - [x] Creating a Custom Post Table View Cell.
+  - [x] Decorating the Post Table View Cell.
 
 * Friday, July 30th, 2015
-  - [x] .
-  - [x] .
-  - [x] .
+  - [x] Keeping the UI up to Date .
+  - [x] Implementing location ,Pull-To-Refresh and Endless Scrolling.
 
 * Friday, August 7th, 2015
   - [x] Critical : Polish .
