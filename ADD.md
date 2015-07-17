@@ -92,12 +92,12 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
   - [x] Creating a Custom Post Table View Cell.
   - [x] Decorating the Post Table View Cell.
   - [x] Keeping the UI up to Date .
+  - [x] Creating profile page .
 
 * Friday, July 30th, 2015
   - [x] Implementing location ,Pull-To-Refresh and Endless Scrolling.
   - [x] Implementing a product Search with Parse.
   - [x] Implementing chat (MESSAGING WITH PARSE).
-  - [x] Creating profile page .
 
 * Friday, August 7th, 2015
   - [x] Adding a Signup and Login Screen .
