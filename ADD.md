@@ -19,7 +19,8 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
 * you will have access to the items you need, listed by locals.... (map)
 * When you find something you like, all you need to do is have a quick chat with the seller or add the item to your watching list..
 * Do you need a specific item?  Search for the items you want by categories (Electronics, Fashion, Automobile, etc.)
-*      Follow other users
+*      
+     - Follow other users
      - View product posted by other users
      - Post product
      - Customize product with filters.
