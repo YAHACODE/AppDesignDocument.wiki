@@ -67,11 +67,10 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
        - var price: String
        - var Category: Array
 
-A Product class is created for each Product in a deck.The most important properties of a product are the photos, title, price...
+ A Product class is created for each Product in a deck.The most important properties of a product are the photos, title, price...
  
- - FlaggedContent: 
-
-stores which content was flagged by which user. When a user flags a post, a FlaggedContent object is created
+ - FlaggedContent  : 
+ stores which content was flagged by which user. When a user flags a post, a FlaggedContent object is created
    
 
 #MVP Milestones#
