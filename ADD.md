@@ -37,13 +37,13 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
 
 * Views, View Controllers, and Other Swift Classes: : 
   - HomepageViewController (product page). 
-  - searchpageViewController (categories, map...).
-  - additemViewController .
-  - itemdetailpageViewController .
-  - messagingpageViewController. 
-  - MyStuffpageViewController.
-  - LoginscreenViewController (Landing page for new user).
-  - accountcreationpageViewController .
+  - SearchPageViewController (categories, map...).
+  - AddItemViewController.
+  - ItemDetailPageViewController .
+  - MessagingPageViewController. 
+  - MyStuffPageViewController.
+  - LoginScreenViewController (Landing page for new user).
+  - AccountCreationPageViewController.
   
 
 * Data Model : 
