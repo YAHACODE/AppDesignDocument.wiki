@@ -83,7 +83,7 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
   - [x] Connecting to our Parse Backend .
 
 * Friday, July 17th, 2015
-  - [ ] Setting up the App Structure (UITabBarController, ViewController)
+  - [x] Setting up the App Structure (UITabBarController, ViewController)
   - [ ] Adding Product (Taking Photos, adding information, uploading )
 
 * Friday, July 24th, 2015
