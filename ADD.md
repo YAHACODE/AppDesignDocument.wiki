@@ -84,11 +84,11 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
 
 * Friday, July 17th, 2015
   - [x] Setting up the App Structure (UITabBarController, ViewController)
-  - [ ] Adding Product (Taking Photos, adding information, uploading )
+  - [x] Adding Product (Taking Photos, adding information, uploading )
+  - [X] Fetching Data(products)from Parse .
+  - [ ] Building the Timeline(product page).
 
 * Friday, July 24th, 2015
-  - [ ] Fetching Data(products)from Parse .
-  - [ ] Building the Timeline(product page).
   - [ ] Creating a Custom Post Table View Cell.
   - [ ] Decorating the Post Table View Cell.
   - [ ] Keeping the UI up to Date .
