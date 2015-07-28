@@ -86,18 +86,18 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
   - [x] Setting up the App Structure (UITabBarController, ViewController)
   - [x] Adding Product (Taking Photos, adding information, uploading )
   - [X] Fetching Data(products)from Parse .
-  - [ ] Building the Timeline(product page).
+  - [X] Building the Timeline(product page).
 
 * Friday, July 24th, 2015
-  - [ ] Creating a Custom Post Table View Cell.
+  - [X] Creating a Custom Post Table View Cell.
   - [ ] Decorating the Post Table View Cell.
   - [ ] Keeping the UI up to Date .
-  - [ ] Creating profile page .
+  - [X] Creating profile page .
 
 * Friday, July 30th, 2015
-  - [ ] Implementing location ,Pull-To-Refresh and Endless Scrolling (researching).
-  - [ ] Implementing a product Search with Parse (researching).
-  - [ ] Implementing chat (MESSAGING WITH PARSE)(researching).
+  - [ ] Implementing location ,Pull-To-Refresh and Endless Scrolling.
+  - [ ] Implementing a product Search with Parse.
+  - [ ] Implementing chat (MESSAGING WITH PARSE).
 
 * Friday, August 7th, 2015
   - [ ] Adding a Signup and Login Screen .
