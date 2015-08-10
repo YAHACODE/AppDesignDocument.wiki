@@ -97,14 +97,14 @@ Renty, a local marketplace that help neighbours rent, exchange and sell secondha
 
 * Friday, July 30th, 2015
   - [X] Implementing location ,Pull-To-Refresh and Endless Scrolling.
-  - [ ] Implementing a product Search with Parse.
+  - [X] Implementing a product Search with Parse.
   - [ ] Implementing chat (MESSAGING WITH PARSE).
 
 * Friday, August 7th, 2015
   - [X] Adding a Signup and Login Screen .
   - [X] Fixing a Memory Issue.
   - [X] Adding Basic Error Handling.
-  - [ ] Improving the Design.
+  - [X] Improving the Design.
   - [ ] Critical : Polish .
   - [ ] Clean-up code .
   - [ ] Fix bugs .
