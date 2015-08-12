@@ -1,6 +1,6 @@
 # Objective #
 Renters, a local marketplace that help neighbours rent, exchange and sell secondhand product quickly from their phones  . The airbnb of everyday things
-APP NAME , WHO YOU'RE TARGETING , PROBLEM AND SOLUTION, MONETIZATION , what did you learn struggles and challenge
+
 
 
  - save money and earn money .
